@@ -1,0 +1,10 @@
+### Definition.
+* A dynamic parser generator.
+* Suitable for DSL creation in pure java.
+* Though parsing complex general purposed programming languages are feasible.
+* Recognizes LL(*) grammar.
+* Requires JDK 1.6 or above.
+
+### Useful links.
+* For quick start guide, please refer to project's [README](https://github.com/pfmiles/dropincc.java#readme) file. There is also a toy example in blog [entry](http://pfmiles.github.com/blog/dropincc-dot-java-the-ultimate-tool-to-create-dsls-in-java/).
+* For the idea and concepts behind the design of dropincc.java, please have a look at [Design Concepts]() page.
