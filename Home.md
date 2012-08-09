@@ -4,6 +4,7 @@
 * Though parsing complex general purposed programming languages are feasible.
 * Recognizes LL(*) grammar.
 * Requires JDK 1.6 or above.
+* No any other dependencies except for the built-in java library.
 
 ### Useful links.
 * For quick start guide, please refer to project's [README](https://github.com/pfmiles/dropincc.java#readme) file. There is also a toy example in blog [entry](http://pfmiles.github.com/blog/dropincc-dot-java-the-ultimate-tool-to-create-dsls-in-java/).
