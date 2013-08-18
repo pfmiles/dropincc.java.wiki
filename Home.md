@@ -10,4 +10,4 @@
 * For quick start guide, please refer to project's [README](https://github.com/pfmiles/dropincc.java#readme) file. There is also a toy example in blog [entry](http://pfmiles.github.com/blog/dropincc-dot-java-the-ultimate-tool-to-create-dsls-in-java/).
 * For currently release versions, please go to [Version Planning and Release Log](https://github.com/pfmiles/dropincc.java/wiki/Version-Planning-and-Release-Log) page.
 * For the idea and concepts behind the design of dropincc.java, please have a look at [Design Concepts](http://pfmiles.github.com/blog/ideas-and-concepts-behind-dropincc-dot-java/) page.
-* For source branches description, please refer to [Branch Description]()
+* For source branches description, please refer to [Branch Description](https://github.com/pfmiles/dropincc.java/wiki/Branch-Description)
