@@ -6,7 +6,7 @@
 
 ***
 * v0.3.0 which performs a 'longest-matching' lexer behavior is in heavy development...  
-* Current stable release is v0.2.1
+* Current stable release is [v0.2.1](https://github.com/pfmiles/dropincc.java/releases/tag/v0.2.1)
 
 ***
 * [v0.2.1](https://github.com/pfmiles/dropincc.java/releases/tag/v0.2.1), released on 08.15.2013. It's a production release which correctness is proven. It's being run dozens of millions of times everyday in some of our online systems.
