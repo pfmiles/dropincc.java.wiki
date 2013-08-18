@@ -1,0 +1,1 @@
+* The 0.2.x branch is maintained separately.
