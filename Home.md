@@ -6,6 +6,17 @@
 * Requires JDK 1.6 or above.
 * No any other dependencies except for the built-in java library.
 
+### Installation.
+* The latest v0.2.x packages are already in maven central repo. Just specify the dependency to include it:   
+```xml
+<dependency>
+    <groupId>com.github.pfmiles</groupId>
+    <artifactId>dropincc.java</artifactId>
+    <version>0.2.1</version>
+</dependency>
+```
+* Or you can download the binary & source jars on page: https://github.com/pfmiles/dropincc.java/releases  
+
 ### Useful links.
 * For quick start guide, please refer to project's [README](https://github.com/pfmiles/dropincc.java#readme) file. There is also a toy example in blog [entry](http://pfmiles.github.com/blog/dropincc-dot-java-the-ultimate-tool-to-create-dsls-in-java/).
 * For currently release versions, please go to [Version Planning and Release Log](https://github.com/pfmiles/dropincc.java/wiki/Version-Planning-and-Release-Log) page.
