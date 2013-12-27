@@ -22,3 +22,4 @@
 * For currently release versions, please go to [Version Planning and Release Log](https://github.com/pfmiles/dropincc.java/wiki/Version-Planning-and-Release-Log) page.
 * For the idea and concepts behind the design of dropincc.java, please have a look at [Design Concepts](http://pfmiles.github.com/blog/ideas-and-concepts-behind-dropincc-dot-java/) page.
 * For source branches description, please refer to [Branch Description](https://github.com/pfmiles/dropincc.java/wiki/Branch-Description)
+* 中文版用户指南(for v0.2.x) [dropincc.java用户指南.pdf](http://pfmiles.github.io/files/dropincc.java-user-guide-cn.pdf)
