@@ -7,12 +7,12 @@
 * No any other dependencies except for the built-in java library.
 
 ### Installation.
-* The latest v0.2.2 packages are already in maven central repo. Just specify the dependency to include it:   
+* The latest v0.2.x packages are already in maven central repo. Just specify the dependency to include it:   
 ```xml
 <dependency>
     <groupId>com.github.pfmiles</groupId>
     <artifactId>dropincc.java</artifactId>
-    <version>0.2.2</version>
+    <version>0.2.3</version>
 </dependency>
 ```
 * Or you can download the binary & source jars on page: https://github.com/pfmiles/dropincc.java/releases  
